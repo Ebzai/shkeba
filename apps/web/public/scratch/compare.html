@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Card Assets Quality Comparison</title>
+<style>
+  body {
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 24px;
+  }
+  h1, h2 {
+    color: #f59e0b;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .card-box {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+  }
+  .card-box h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #38bdf8;
+  }
+  .preview-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .img-wrapper {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    overflow: hidden;
+    display: inline-block;
+  }
+  .img-200 { width: 140px; height: 196px; }
+  .img-300 { width: 210px; height: 294px; }
+  .img-400 { width: 280px; height: 392px; }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .label {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 6px;
+  }
+</style>
+</head>
+<body>
+  <h1>مقارنة جودة كروت الشكبة الـ 13 المحسنة بدقة فائقة</h1>
+  <p>فحص البطاقات الـ 13 المحسنة (8, 9, 10 في كل الأنواع الأربعة + ظهر الكرت) بأحجام مختلفة للتأكد من حدة التفاصيل، الحواف، الخطوط، وعدم وجود أي تشويه أو قص.</p>
+
+  <h2>1. عرض البطاقات المحسنة (عرض 210px - 300px)</h2>
+  <div class="grid">
+    <div class="card-box">
+      <h3>8 Dinari (ديناري)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/8D1.svg" alt="8 Dinari">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>8 Koba (كوبة)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/8H1.svg" alt="8 Koba">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>8 Spati (سباتي)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/8c1.svg" alt="8 Spati">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>8 Syoof (سيوف)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/8S1.svg" alt="8 Syoof">
+      </div>
+    </div>
+
+    <div class="card-box">
+      <h3>9 Dinari (ديناري)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/9D1.svg" alt="9 Dinari">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>9 Koba (كوبة)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/9H1.svg" alt="9 Koba">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>9 Spati (سباتي)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/9c1.svg" alt="9 Spati">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>9 Syoof (سيوف)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/9S1.svg" alt="9 Syoof">
+      </div>
+    </div>
+
+    <div class="card-box">
+      <h3>10 Dinari (ديناري)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/10D1.svg" alt="10 Dinari">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>10 Koba (كوبة)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/10H1.svg" alt="10 Koba">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>10 Spati (سباتي)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/10c1.svg" alt="10 Spati">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>10 Syoof (سيوف)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/10S1.svg" alt="10 Syoof">
+      </div>
+    </div>
+
+    <div class="card-box">
+      <h3>ظهر الكرت الأصلي (Card Back)</h3>
+      <div class="img-wrapper img-300">
+        <img src="/scratch/enhanced_cards/card-back.svg" alt="Card Back">
+      </div>
+    </div>
+  </div>
+
+  <h2>2. عرض كبير عالي الدقة (400px Large Display)</h2>
+  <div class="preview-row" style="flex-wrap: wrap;">
+    <div class="card-box">
+      <h3>10 Dinari (400px)</h3>
+      <div class="img-wrapper img-400">
+        <img src="/scratch/enhanced_cards/10D1.svg" alt="10 Dinari Large">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>9 Koba (400px)</h3>
+      <div class="img-wrapper img-400">
+        <img src="/scratch/enhanced_cards/9H1.svg" alt="9 Koba Large">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>8 Syoof (400px)</h3>
+      <div class="img-wrapper img-400">
+        <img src="/scratch/enhanced_cards/8S1.svg" alt="8 Syoof Large">
+      </div>
+    </div>
+    <div class="card-box">
+      <h3>ظهر الكرت (400px)</h3>
+      <div class="img-wrapper img-400">
+        <img src="/scratch/enhanced_cards/card-back.svg" alt="Card Back Large">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
