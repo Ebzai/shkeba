@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  transpilePackages: ["@shkeba/protocol"],
+  transpilePackages: ["@shkeba/protocol", "@shkeba/game-engine"],
 };
 
 export default nextConfig;

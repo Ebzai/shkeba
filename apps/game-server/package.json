@@ -5,6 +5,7 @@
   "type": "module",
   "main": "./dist/index.js",
   "scripts": {
+    "prebuild": "cd ../../ && npm run build -w @shkeba/protocol -w @shkeba/game-engine",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

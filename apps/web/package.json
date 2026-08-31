@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "prebuild": "cd ../../ && npm run build -w @shkeba/protocol -w @shkeba/game-engine",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
